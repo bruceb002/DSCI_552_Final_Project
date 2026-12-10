@@ -1,0 +1,10 @@
+# Environment: Python 3.11, Apple Silicon (M1)
+# TensorFlow Metal provides GPU acceleration on Apple Silicon.
+
+tensorflow==2.16.2
+keras==3.15.1
+tensorflow-metal==1.2.0; sys_platform == "darwin" and platform_machine == "arm64"
+numpy==1.26.4
+pandas==3.0.6
+matplotlib==3.11.2
+scikit-learn==1.9.1

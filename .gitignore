@@ -1,0 +1,21 @@
+# Jupyter Notebook checkpoints (root and subfolders)
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*-checkpoint.ipynb
+**/*-checkpoint.ipynb
+
+# OS and Python clutter
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Large datasets and model weights
+data/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.safetensors
