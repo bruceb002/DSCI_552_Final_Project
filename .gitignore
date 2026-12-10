@@ -10,7 +10,6 @@ __pycache__/
 *.py[cod]
 
 # Large datasets and model weights
-data/
 *.h5
 *.hdf5
 *.pt
